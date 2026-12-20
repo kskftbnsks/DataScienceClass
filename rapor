@@ -1,0 +1,17 @@
+--Model--
+kullanacağım veri setinin şeklini, boş satırlarını, ülke sayısını ve tarih aralığını kontrol ettim
+tarih sütununu to_datetime ile gerçekten tarih haline getirdim 
+target_inf isimli yeni bir sütun ekledim ve 1 yukarı kaydırarak sonraki ayın enflasyonunu göstermesini sağladım
+target_inf sütunun yaparken veriyi ülkelere göre grupladım bu sayede başka ülkenin enflasyonu önceki ülkeye karışmadı
+missing value içeren satırları sildim 389 satır silindi
+veri setini 80 10 10 olucak şekilde ayırdım ayırırken gelecekten veri sızmaması için tarihe göre yaptım bunu
+train setinde fit kullanırken validation ve test setinde kullanmadım modelin test edileceği setin ortalama ve standart sapmasını bilmesini istemiyoruz
+önce modelleri feature engineeering kullanmadan test ettim ki fe den sonra kıyaslama yapabileyim. bunu yaparken kesinlikle test setine dokunmadım validation setini kullandım test setini en son validation değerlerine bakarak seçtiğim modelde kullanıcam
+model olarak linner regression, lasso, ridge ve random forest kullandım
+lassonun alpha değerine 0.1 verdim çünkü 1 verince Inflation dışındaki özelliklerin katsayısını direkt 0 yapıyor r2 yüksek çıksa da mae ve mse kötü çıkıyor
+test sonuçlarını aldım
+feature engineerin kullanarak denemek için önceki testte kullandığım veri setini df_fe olarak koyaladım ve 7 yeni özellik ekledim
+yeni özellikler eklerken ülkelere göre gruplandırdım bu yüzden tekrar missing value lar ortaya çıktı bunlatı temizledim ve 25 ülke olduğu için 25 satır daha silindi (başlangıçta 4798 satırım varken şuan 4359 satırım var)
+tekrar veri setini 3 e böldüm ve daha önce kullandığım modelleri tekrar test ettim
+feature engineerin gerçekten işe yaradı mae ve mse değerleri düştü ve en iyi değerleri veren model feature engineering ile eğitilmiş lasso 
+fe lasso yu test ettim ve validation testinden bile iyi sonuç verdi
