@@ -1,4 +1,4 @@
---Model--
+--Model-- Furkan
 kullanacağım veri setinin şeklini, boş satırlarını, ülke sayısını ve tarih aralığını kontrol ettim
 tarih sütununu to_datetime ile gerçekten tarih haline getirdim 
 target_inf isimli yeni bir sütun ekledim ve 1 yukarı kaydırarak sonraki ayın enflasyonunu göstermesini sağladım
@@ -15,3 +15,6 @@ yeni özellikler eklerken ülkelere göre gruplandırdım bu yüzden tekrar miss
 tekrar veri setini 3 e böldüm ve daha önce kullandığım modelleri tekrar test ettim
 feature engineerin gerçekten işe yaradı mae ve mse değerleri düştü ve en iyi değerleri veren model feature engineering ile eğitilmiş lasso 
 fe lasso yu test ettim ve validation testinden bile iyi sonuç verdi
+--Veri Temizleme
+
+--Veriyi Görselleştirme
