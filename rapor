@@ -15,7 +15,7 @@ yeni özellikler eklerken ülkelere göre gruplandırdım bu yüzden tekrar miss
 tekrar veri setini 3 e böldüm ve daha önce kullandığım modelleri tekrar test ettim
 feature engineerin gerçekten işe yaradı mae ve mse değerleri düştü ve en iyi değerleri veren model feature engineering ile eğitilmiş lasso 
 fe lasso yu test ettim ve validation testinden bile iyi sonuç verdi
---Veri Temizleme
+
 ----------------------------------------------------------------------
                                                --Visualization--
 I loaded both datasets (WLD_RTFP_country_2023-10-02.csv and WLD_RTP_details_2023-10-02.csv) from the data folder and inspected their first rows and column names.
