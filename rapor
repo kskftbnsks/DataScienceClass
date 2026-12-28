@@ -30,4 +30,4 @@ I grouped the data by year to calculate the average inflation and plotted a line
 I grouped the data by country to find the top 10 countries with the highest average inflation, visualized them with a horizontal bar plot, and saved it to outputs/top10_countries_inflation.png.
 I created a boxplot for those top 10 countries to compare their inflation distributions and clearly see extreme outliers (such as high spikes in South Sudan and Syria), saving it to outputs/inflation_boxplot_top10.png.
 I filtered 4 selected countries (Sudan, South Sudan, Lebanon, and Syrian Arab Republic) and plotted a multi-line chart of their yearly average inflation to compare their trends over time, saving it to outputs/focus_countries_trend.png.
-Finally, I grouped the data by month and plotted a bar chart of monthly average inflation to check for seasonality patterns before modeling
+Finally, I grouped the data by month and plotted a bar chart of monthly average inflation to check for seasonality patterns before modeling.
