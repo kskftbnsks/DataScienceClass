@@ -17,10 +17,12 @@ Feature engineering truly worked: MAE and MSE decreased, and the best-performing
 I evaluated the FE Lasso model on the test set, and it performed even better than it did on the validation set.
 ----------------------------------------------------------------------
                                                --Visualization--
-I loaded both datasets (WLD_RTFP_country_2023-10-02.csv and WLD_RTP_details_2023-10-02.csv) from the data folder and inspected their first rows and column names.
+I loaded both datasets (WLD_RTFP_country_2023-10-02.csv and WLD_RTP_details_2023-10-02.csv) from the data folder and inspected their shapes, missing values, number of countries, date range, summary statistics, and column names.
 I set the plot style to "whitegrid" using seaborn.
-I converted the date column in df_country to datetime format and extracted year and month columns for time-based analysis.
-I created a correlation heatmap for Open, High, Low, Close, and Inflation to inspect the relationships between numerical variables and saved it to outputs/correlation_heatmap.png.
+I converted the date column in df_country to datetime format, sorted the data by country and date, and dropped rows with missing values (leaving 4,434 clean rows out of 4,798).
+I saved the cleaned dataset to data/cleaned_country.csv so that the modeling step uses the exact same cleaned data.
+I extracted year and month columns from the date column for time-based analysis.
+I created a correlation heatmap for Open, High, Low, Close, and Inflation using the cleaned data to inspect the relationships between numerical variables and saved it to outputs/correlation_heatmap.png.
 In df_details, I removed the "%" signs from the average_annualized_food_volatility and average_annualized_food_inflation columns and converted them to float values.
 I plotted a scatter plot of volatility vs. inflation using df_details to observe the relationship between price fluctuations and average inflation, and saved it to outputs/volatility_vs_inflation.png.
 I created a histogram (with 20 bins) of the Inflation column to examine its overall distribution and saved it to outputs/inflation_histogram.png.
@@ -28,4 +30,4 @@ I grouped the data by year to calculate the average inflation and plotted a line
 I grouped the data by country to find the top 10 countries with the highest average inflation, visualized them with a horizontal bar plot, and saved it to outputs/top10_countries_inflation.png.
 I created a boxplot for those top 10 countries to compare their inflation distributions and clearly see extreme outliers (such as high spikes in South Sudan and Syria), saving it to outputs/inflation_boxplot_top10.png.
 I filtered 4 selected countries (Sudan, South Sudan, Lebanon, and Syrian Arab Republic) and plotted a multi-line chart of their yearly average inflation to compare their trends over time, saving it to outputs/focus_countries_trend.png.
-Finally, I grouped the data by month and plotted a bar chart of monthly average inflation to check for seasonality patterns before modeling, saving it to outputs/monthly_seasonality.png.
+Finally, I grouped the data by month and plotted a bar chart of monthly average inflation to check for seasonality patterns before modeling
